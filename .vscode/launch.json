@@ -1,0 +1,63 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Current File",
+            "request": "launch",
+            "mainClass": "${file}"
+        },
+        {
+            "type": "java",
+            "name": "LibraryApiGatewayApplication",
+            "request": "launch",
+            "mainClass": "com.example.library_api_gateway.LibraryApiGatewayApplication",
+            "projectName": "library-api-gateway"
+        },
+        {
+            "type": "java",
+            "name": "LibraryAuthServiceApplication",
+            "request": "launch",
+            "mainClass": "com.example.library_auth_service.LibraryAuthServiceApplication",
+            "projectName": "library-auth-service"
+        },
+        {
+            "type": "java",
+            "name": "LibraryBookServiceApplication",
+            "request": "launch",
+            "mainClass": "com.example.library_book_service.LibraryBookServiceApplication",
+            "projectName": "library-book-service"
+        },
+        {
+            "type": "java",
+            "name": "LibraryBorrowServiceApplication",
+            "request": "launch",
+            "mainClass": "com.example.library_borrow_service.LibraryBorrowServiceApplication",
+            "projectName": "library-borrow-service"
+        },
+        {
+            "type": "java",
+            "name": "LibraryEurekaServerApplication",
+            "request": "launch",
+            "mainClass": "com.example.library_eureka_server.LibraryEurekaServerApplication",
+            "projectName": "library-eureka-server"
+        },
+        {
+            "type": "java",
+            "name": "LibraryNotificationServiceApplication",
+            "request": "launch",
+            "mainClass": "com.example.library_notification_service.LibraryNotificationServiceApplication",
+            "projectName": "library-notification-service"
+        },
+        {
+            "type": "java",
+            "name": "LibraryUserServiceApplication",
+            "request": "launch",
+            "mainClass": "com.example.library_user_service.LibraryUserServiceApplication",
+            "projectName": "library-user-service"
+        }
+    ]
+}
